@@ -1,29 +1,66 @@
-Working in a command line environment is recommended for ease of use with git and dvc. If on Windows, WSL1 or 2 is recommended.
+# Deploying a Scalable Machine Learning Pipeline with FastAPI
 
-# Environment Set up (pip or conda)
-* Option 1: use the supplied file `environment.yml` to create a new environment with conda
-* Option 2: use the supplied file `requirements.txt` to create a new environment with pip
-    
-## Repositories
-* Create a directory for the project and initialize git.
-    * As you work on the code, continually commit changes. Trained models you want to use in production must be committed to GitHub.
-* Connect your local git repo to GitHub.
-* Setup GitHub Actions on your repo. You can use one of the pre-made GitHub Actions if at a minimum it runs pytest and flake8 on push and requires both to pass without error.
-    * Make sure you set up the GitHub Action to have the same version of Python as you used in development.
+A reproducible historical Census income classification pipeline and local API. It trains a binary classifier, evaluates the held-out data and categorical slices, persists the trained artifacts, and exposes JSON predictions through FastAPI.
 
-# Data
-* Download census.csv and commit it to dvc.
-* This data is messy, try to open it in pandas and see what you get.
-* To clean it, use your favorite text editor to remove all spaces.
+## Environment
 
-# Model
-* Using the starter code, write a machine learning model that trains on the clean data and saves the model. Complete any function that has been started.
-* Write unit tests for at least 3 functions in the model code.
-* Write a function that outputs the performance of the model on slices of the data.
-    * Suggestion: for simplicity, the function can just output the performance on slices of just the categorical features.
-* Write a model card using the provided template.
+Use Python 3.12 (the same version configured in GitHub Actions). From the repository root:
 
-# API Creation
-*  Create a RESTful API using FastAPI this must implement:
-    * GET on the root giving a welcome message.
-    * POST that does model inference.
+```bash
+python -m venv .venv
+# Windows Git Bash:
+source .venv/Scripts/activate
+# macOS / Linux instead:
+# source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Alternatively, use `conda env create -f environment.yml` and `conda activate fastapi`.
+
+## Train and evaluate
+
+The supplied Census dataset is included at `data/census.csv`. No external download is required.
+
+```bash
+python train_model.py
+```
+
+This regenerates the fitted model, encoder, and label binarizer, as well as `metrics.json` and `slice_output.txt`. Trained artifacts are already included so the API can run without first retraining. See `model_card.md` for the data, methods, evaluation, and limitations.
+
+## Test and lint
+
+```bash
+python -m pytest -v
+python -m flake8 .
+```
+
+The nine tests cover model training, predictions, metrics, preprocessing, persistence, subgroup evaluation, label mapping, both API prediction classes, the welcome endpoint, and request validation. GitHub Actions runs both required tools on every push and pull request and fails if either tool reports an error.
+
+## Start the API
+
+In one terminal, from the project directory and with the environment activated:
+
+```bash
+python -m uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+In a second terminal with the same environment activated:
+
+```bash
+python local_api.py
+```
+
+The script sends a real GET to `/` and a real POST to `/data/`, then displays their HTTP status codes and returned JSON values. Interactive API documentation is available at `http://127.0.0.1:8000/docs` while the server is running.
+
+## Repository structure
+
+- `ml/data.py`: shared categorical and target preprocessing.
+- `ml/model.py`: classifier, serialization, prediction, and evaluation functions.
+- `train_model.py`: reproducible data split, training, and evaluation pipeline.
+- `model/`: fitted model, one-hot encoder, and label binarizer.
+- `main.py`: API routes.
+- `local_api.py`: HTTP client demonstration.
+- `test_ml.py`, `test_api.py`: automated tests.
+- `slice_output.txt`, `metrics.json`, `model_card.md`: evaluation artifacts and documentation.
+- `.github/workflows/manual.yml`: continuous integration workflow.
+- `screenshots/`: required evidence captures.

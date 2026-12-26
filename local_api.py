@@ -1,16 +1,8 @@
-import json
+"""Send real HTTP requests to the running local FastAPI service."""
 
-import requests
+import httpx
 
-# TODO: send a GET using the URL http://127.0.0.1:8000
-r = None # Your code here
-
-# TODO: print the status code
-# print()
-# TODO: print the welcome message
-# print()
-
-
+BASE_URL = "http://127.0.0.1:8000"
 
 data = {
     "age": 37,
@@ -29,10 +21,20 @@ data = {
     "native-country": "United-States",
 }
 
-# TODO: send a POST using the data above
-r = None # Your code here
 
-# TODO: print the status code
-# print()
-# TODO: print the result
-# print()
+def main():
+    """Print the server's actual greeting and inference response."""
+    with httpx.Client(timeout=15.0, trust_env=False) as client:
+        response = client.get(f"{BASE_URL}/")
+        print(f"GET / status code: {response.status_code}")
+        response.raise_for_status()
+        print(f"Welcome message: {response.json()['message']}")
+
+        response = client.post(f"{BASE_URL}/data/", json=data)
+        print(f"POST /data/ status code: {response.status_code}")
+        response.raise_for_status()
+        print(f"Prediction result: {response.json()['result']}")
+
+
+if __name__ == "__main__":
+    main()

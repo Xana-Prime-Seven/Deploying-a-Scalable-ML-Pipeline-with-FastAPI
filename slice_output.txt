@@ -1,0 +1,309 @@
+Held-out test set: categorical slice metrics
+Positive class: >50K; undefined scores reported as 0.
+N/A denotes a category with no held-out observations.
+
+workclass: ?, Count: 357, Positive support: 36
+Precision: 0.8276 | Recall: 0.6667 | F1: 0.7385
+
+workclass: Federal-gov, Count: 191, Positive support: 73
+Precision: 0.7671 | Recall: 0.7671 | F1: 0.7671
+
+workclass: Local-gov, Count: 410, Positive support: 122
+Precision: 0.7227 | Recall: 0.7049 | F1: 0.7137
+
+workclass: Never-worked, Count: 2, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+workclass: Private, Count: 4,574, Positive support: 998
+Precision: 0.7856 | Recall: 0.6353 | F1: 0.7025
+
+workclass: Self-emp-inc, Count: 215, Positive support: 124
+Precision: 0.8047 | Recall: 0.8306 | F1: 0.8175
+
+workclass: Self-emp-not-inc, Count: 499, Positive support: 147
+Precision: 0.8440 | Recall: 0.6259 | F1: 0.7188
+
+workclass: State-gov, Count: 258, Positive support: 68
+Precision: 0.8000 | Recall: 0.7059 | F1: 0.7500
+
+workclass: Without-pay, Count: 2, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+education: 10th, Count: 185, Positive support: 14
+Precision: 0.6667 | Recall: 0.1429 | F1: 0.2353
+
+education: 11th, Count: 244, Positive support: 11
+Precision: 1.0000 | Recall: 0.3636 | F1: 0.5333
+
+education: 12th, Count: 75, Positive support: 4
+Precision: 1.0000 | Recall: 0.2500 | F1: 0.4000
+
+education: 1st-4th, Count: 37, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+education: 5th-6th, Count: 64, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+education: 7th-8th, Count: 127, Positive support: 6
+Precision: 1.0000 | Recall: 0.1667 | F1: 0.2857
+
+education: 9th, Count: 118, Positive support: 7
+Precision: 1.0000 | Recall: 0.1429 | F1: 0.2500
+
+education: Assoc-acdm, Count: 224, Positive support: 53
+Precision: 0.6452 | Recall: 0.7547 | F1: 0.6957
+
+education: Assoc-voc, Count: 271, Positive support: 82
+Precision: 0.7742 | Recall: 0.5854 | F1: 0.6667
+
+education: Bachelors, Count: 1,075, Positive support: 441
+Precision: 0.7894 | Recall: 0.8413 | F1: 0.8145
+
+education: Doctorate, Count: 90, Positive support: 68
+Precision: 0.8243 | Recall: 0.8971 | F1: 0.8592
+
+education: HS-grad, Count: 2,091, Positive support: 333
+Precision: 0.8082 | Recall: 0.3544 | F1: 0.4927
+
+education: Masters, Count: 326, Positive support: 179
+Precision: 0.8542 | Recall: 0.9162 | F1: 0.8841
+
+education: Preschool, Count: 13, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+education: Prof-school, Count: 116, Positive support: 83
+Precision: 0.8182 | Recall: 0.9759 | F1: 0.8901
+
+education: Some-college, Count: 1,452, Positive support: 285
+Precision: 0.7163 | Recall: 0.5228 | F1: 0.6045
+
+marital-status: Divorced, Count: 918, Positive support: 97
+Precision: 0.8947 | Recall: 0.3505 | F1: 0.5037
+
+marital-status: Married-AF-spouse, Count: 6, Positive support: 3
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+marital-status: Married-civ-spouse, Count: 3,029, Positive support: 1,353
+Precision: 0.7806 | Recall: 0.7073 | F1: 0.7421
+
+marital-status: Married-spouse-absent, Count: 78, Positive support: 4
+Precision: 1.0000 | Recall: 0.2500 | F1: 0.4000
+
+marital-status: Never-married, Count: 2,067, Positive support: 84
+Precision: 0.8409 | Recall: 0.4405 | F1: 0.5781
+
+marital-status: Separated, Count: 199, Positive support: 15
+Precision: 0.8750 | Recall: 0.4667 | F1: 0.6087
+
+marital-status: Widowed, Count: 211, Positive support: 12
+Precision: 0.8750 | Recall: 0.5833 | F1: 0.7000
+
+occupation: ?, Count: 359, Positive support: 36
+Precision: 0.8276 | Recall: 0.6667 | F1: 0.7385
+
+occupation: Adm-clerical, Count: 765, Positive support: 112
+Precision: 0.7361 | Recall: 0.4732 | F1: 0.5761
+
+occupation: Armed-Forces, Count: 1, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+occupation: Craft-repair, Count: 814, Positive support: 179
+Precision: 0.7030 | Recall: 0.3966 | F1: 0.5071
+
+occupation: Exec-managerial, Count: 810, Positive support: 399
+Precision: 0.8157 | Recall: 0.8095 | F1: 0.8126
+
+occupation: Farming-fishing, Count: 209, Positive support: 20
+Precision: 1.0000 | Recall: 0.3000 | F1: 0.4615
+
+occupation: Handlers-cleaners, Count: 249, Positive support: 11
+Precision: 1.0000 | Recall: 0.2727 | F1: 0.4286
+
+occupation: Machine-op-inspct, Count: 402, Positive support: 50
+Precision: 0.8261 | Recall: 0.3800 | F1: 0.5205
+
+occupation: Other-service, Count: 668, Positive support: 20
+Precision: 1.0000 | Recall: 0.1500 | F1: 0.2609
+
+occupation: Priv-house-serv, Count: 30, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+occupation: Prof-specialty, Count: 826, Positive support: 364
+Precision: 0.8020 | Recall: 0.8791 | F1: 0.8388
+
+occupation: Protective-serv, Count: 118, Positive support: 40
+Precision: 0.7742 | Recall: 0.6000 | F1: 0.6761
+
+occupation: Sales, Count: 734, Positive support: 212
+Precision: 0.7829 | Recall: 0.6462 | F1: 0.7080
+
+occupation: Tech-support, Count: 189, Positive support: 63
+Precision: 0.7414 | Recall: 0.6825 | F1: 0.7107
+
+occupation: Transport-moving, Count: 334, Positive support: 61
+Precision: 0.5714 | Recall: 0.2623 | F1: 0.3596
+
+relationship: Husband, Count: 2,658, Positive support: 1,182
+Precision: 0.7751 | Recall: 0.7115 | F1: 0.7419
+
+relationship: Not-in-family, Count: 1,688, Positive support: 159
+Precision: 0.8649 | Recall: 0.4025 | F1: 0.5494
+
+relationship: Other-relative, Count: 178, Positive support: 9
+Precision: 0.7500 | Recall: 0.3333 | F1: 0.4615
+
+relationship: Own-child, Count: 982, Positive support: 14
+Precision: 1.0000 | Recall: 0.4286 | F1: 0.6000
+
+relationship: Unmarried, Count: 681, Positive support: 39
+Precision: 0.8421 | Recall: 0.4103 | F1: 0.5517
+
+relationship: Wife, Count: 321, Positive support: 165
+Precision: 0.8248 | Recall: 0.6848 | F1: 0.7483
+
+race: Amer-Indian-Eskimo, Count: 66, Positive support: 9
+Precision: 0.8000 | Recall: 0.4444 | F1: 0.5714
+
+race: Asian-Pac-Islander, Count: 208, Positive support: 55
+Precision: 0.7234 | Recall: 0.6182 | F1: 0.6667
+
+race: Black, Count: 644, Positive support: 87
+Precision: 0.8750 | Recall: 0.5632 | F1: 0.6853
+
+race: Other, Count: 65, Positive support: 4
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+race: White, Count: 5,525, Positive support: 1,413
+Precision: 0.7848 | Recall: 0.6737 | F1: 0.7251
+
+sex: Female, Count: 2,130, Positive support: 254
+Precision: 0.8506 | Recall: 0.5827 | F1: 0.6916
+
+sex: Male, Count: 4,378, Positive support: 1,314
+Precision: 0.7776 | Recall: 0.6811 | F1: 0.7262
+
+native-country: ?, Count: 127, Positive support: 30
+Precision: 0.8214 | Recall: 0.7667 | F1: 0.7931
+
+native-country: Cambodia, Count: 4, Positive support: 1
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Canada, Count: 26, Positive support: 4
+Precision: 0.5000 | Recall: 0.2500 | F1: 0.3333
+
+native-country: China, Count: 15, Positive support: 4
+Precision: 0.7500 | Recall: 0.7500 | F1: 0.7500
+
+native-country: Columbia, Count: 14, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Cuba, Count: 13, Positive support: 4
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+
+native-country: Dominican-Republic, Count: 19, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Ecuador, Count: 6, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: El-Salvador, Count: 25, Positive support: 2
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: England, Count: 15, Positive support: 6
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+
+native-country: France, Count: 4, Positive support: 2
+Precision: 0.5000 | Recall: 1.0000 | F1: 0.6667
+
+native-country: Germany, Count: 25, Positive support: 7
+Precision: 0.8000 | Recall: 0.5714 | F1: 0.6667
+
+native-country: Greece, Count: 2, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Guatemala, Count: 12, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: Haiti, Count: 11, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: Holand-Netherlands, Count: 0, Positive support: 0
+Precision: N/A | Recall: N/A | F1: N/A
+
+native-country: Honduras, Count: 1, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Hong, Count: 3, Positive support: 1
+Precision: 0.5000 | Recall: 1.0000 | F1: 0.6667
+
+native-country: Hungary, Count: 4, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: India, Count: 22, Positive support: 8
+Precision: 0.6154 | Recall: 1.0000 | F1: 0.7619
+
+native-country: Iran, Count: 8, Positive support: 3
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Ireland, Count: 2, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Italy, Count: 16, Positive support: 9
+Precision: 0.8571 | Recall: 0.6667 | F1: 0.7500
+
+native-country: Jamaica, Count: 20, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Japan, Count: 16, Positive support: 7
+Precision: 0.8000 | Recall: 0.5714 | F1: 0.6667
+
+native-country: Laos, Count: 4, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Mexico, Count: 130, Positive support: 2
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+
+native-country: Nicaragua, Count: 9, Positive support: 1
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Outlying-US(Guam-USVI-etc), Count: 3, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Peru, Count: 4, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Philippines, Count: 43, Positive support: 13
+Precision: 0.8333 | Recall: 0.7692 | F1: 0.8000
+
+native-country: Poland, Count: 10, Positive support: 2
+Precision: 0.6667 | Recall: 1.0000 | F1: 0.8000
+
+native-country: Portugal, Count: 6, Positive support: 1
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Puerto-Rico, Count: 23, Positive support: 4
+Precision: 1.0000 | Recall: 0.5000 | F1: 0.6667
+
+native-country: Scotland, Count: 2, Positive support: 1
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: South, Count: 23, Positive support: 7
+Precision: 1.0000 | Recall: 0.1429 | F1: 0.2500
+
+native-country: Taiwan, Count: 8, Positive support: 3
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: Thailand, Count: 3, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: Trinadad&Tobago, Count: 5, Positive support: 0
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
+
+native-country: United-States, Count: 5,817, Positive support: 1,441
+Precision: 0.7884 | Recall: 0.6669 | F1: 0.7226
+
+native-country: Vietnam, Count: 4, Positive support: 1
+Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000
+
+native-country: Yugoslavia, Count: 4, Positive support: 1
+Precision: 0.0000 | Recall: 0.0000 | F1: 0.0000
