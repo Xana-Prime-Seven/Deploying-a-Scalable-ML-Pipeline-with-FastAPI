@@ -64,3 +64,7 @@ The script sends a real GET to `/` and a real POST to `/data/`, then displays th
 - `slice_output.txt`, `metrics.json`, `model_card.md`: evaluation artifacts and documentation.
 - `.github/workflows/manual.yml`: continuous integration workflow.
 - `screenshots/`: required evidence captures.
+
+## GitHub Repository
+
+https://github.com/Xana-Prime-Seven/Deploying-a-Scalable-ML-Pipeline-with-FastAPI
